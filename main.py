@@ -7,6 +7,7 @@ to /output/entry.txt.
 
 import os
 
+# Second-pass note: the joke is the pre-mortem — the assistant planned for lateness, then lived it.
 LINE = "Sorry I’m late — I ran a pre-mortem on being late, found 14 ways it could happen, and then lived through all of them on the way here."
 
 
